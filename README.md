@@ -2,6 +2,10 @@
 
 TensorRT sidecar for [Frigate NVR](https://frigate.video). Efficiently runs inference on a dedicated NVIDIA GPU and exposes it to Frigate via the ZMQ remote detector protocol. Provides significantly better FPS throughput and GPU utilization, with less CPU and host memory usage, compared to Frigate's built-in ONNX Runtime detector.
 
+## License
+
+Condor is licensed under the [MIT License](LICENSE).
+
 ## Performance Observations
 
 Inference against [MegaDetector V6](https://github.com/microsoft/megadetector) models in both YOLOv9 and YOLOv10 architecture, using the largest parameter count variant, we observed the following FPS ceilings with >= 98% GPU utilization:
